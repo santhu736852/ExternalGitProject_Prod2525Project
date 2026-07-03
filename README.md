@@ -1,0 +1,2 @@
+# Package Name : ExternalGitProject_Prod2525Project
+This is a webMethods package and requires a webMethods Integration Server to host it. Package versioning and configuration can be found in the package [manifest](./ExternalGitProject_Prod2525Project/manifest.v3) file. Service and API documentation is available on the package's home page http://&lt;server&gt;:&lt;port&gt;/&lt;packagename>.
